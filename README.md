@@ -1,5 +1,7 @@
 # Offer Line
 
+[Hugging Face · Live practice](https://huggingface.co/spaces/shengtenghou4/offer-line)
+
 [在线试用 / Try it](https://shengtenghou4-star.github.io/offer-line/) · [离线下载 / Download](https://github.com/shengtenghou4-star/offer-line/releases/download/v1.0.0-rc.2/offer-line.html) · [反馈 / Issues](https://github.com/shengtenghou4-star/offer-line/issues)
 
 **I look forward to hear 还是 hearing？**
